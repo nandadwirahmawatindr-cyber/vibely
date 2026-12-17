@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B1230">
+  <title>Pemesanan | Vibely</title>
+  <meta name="description" content="Selesaikan pesananmu di Vibely.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="pemesanan">
+
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.34-4.34"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v1"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.34-4.34M11 8v6M8 11h6"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M8 17V7a1 1 0 0 1 1-1h6.5v11"/><path d="M15.5 9.5h3l2.5 3V17h-1"/><path d="M8 17h.3M11.7 17h4M16 17"/><circle cx="10" cy="17.8" r="1.7"/><circle cx="18" cy="17.8" r="1.7"/><path d="M2 9.5h4.5M3.5 12.5h3M5 15.5H6.5"/></symbol>
+  <symbol id="i-return" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M14.6 12.4a2.6 2.6 0 1 1-1.1-2.1"/><path d="M14.8 8.6v1.8h-1.8"/></symbol>
+  <symbol id="i-secure" viewBox="0 0 24 24"><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/><path d="M5.5 8h13l1.2 12a1 1 0 0 1-1 1.1H5.3a1 1 0 0 1-1-1.1z"/><path d="M9.3 12.3h5.4l-2.7 4z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M2.5 17a24.1 24.1 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.1 24.1 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M10 11v6M14 11v6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></symbol>
+</svg>
+
+<a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+<header class="site-header">
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <a class="topbar__ship" href="katalog.html"><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg>Gratis Ongkir untuk pembelian min. Rp500.000</a>
+      <p class="topbar__promo"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg>Diskon 10% untuk pelanggan baru <button class="topbar__code" type="button" data-salin="VIBELY10" title="Klik untuk menyalin kode">Kode: VIBELY10</button></p>
+      <ul class="topbar__links">
+        <li><a href="about.html#bantuan">Bantuan</a></li>
+        <li><button type="button" data-buka="lacak">Lacak Pesanan</button></li>
+        <li><button type="button" data-buka="toko">Store Locator</button></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="navbar">
+    <div class="container navbar__inner">
+      <a class="logo" href="index.html" aria-label="Vibely, ke beranda">
+        <img class="logo__img" src="assets/images/logo.svg" alt="">
+        <span class="logo__tag">Wear your vibe</span>
+      </a>
+
+      <nav class="nav" id="menu-utama" aria-label="Menu utama">
+        <ul class="nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="katalog.html">Shop</a></li>
+          <li><a href="katalog.html#kategori" class="nav__more">Categories <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></a></li>
+          <li><a href="katalog.html?urut=terbaru">New Arrival</a></li>
+          <li><a href="katalog.html?urut=sale">Sale</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+
+      <form class="search" id="form-cari" role="search" novalidate>
+        <label class="sr-only" for="cari">Cari produk</label>
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <input id="cari" name="q" type="search" placeholder="Cari produk..." autocomplete="off">
+      </form>
+
+      <div class="actions">
+        <a class="icon-btn" href="login.html" id="link-akun" aria-label="Masuk atau daftar"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></a>
+        <a class="icon-btn" href="katalog.html?tampil=wishlist" aria-label="Wishlist"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></a>
+        <a class="icon-btn" href="keranjang.html" aria-label="Keranjang belanja">
+          <svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg>
+          <span class="badge" id="cart-badge" hidden>0</span>
+        </a>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu-utama">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="konten" class="container">
+
+  <div id="pesan-isi">
+    <div class="co-mbar">
+      <a class="co-mbar__btn co-mbar__back" href="keranjang.html" aria-label="Kembali ke keranjang"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <p class="co-mbar__title">Pemesanan</p>
+      <a class="co-mbar__btn" href="keranjang.html" aria-label="Keranjang"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg><span class="badge" id="mbar-badge" hidden>0</span></a>
+    </div>
+    <header class="co-head">
+      <div class="co-head__title">
+        <span class="co-head__check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>
+        <div><h1>Checkout</h1><p>Lengkapi data untuk menyelesaikan pesananmu</p></div>
+      </div>
+      <ol class="stepper" id="stepper" aria-label="Langkah pemesanan">
+        <li class="is-active" data-step="1"><span>1</span>Alamat</li>
+        <li data-step="2"><span>2</span>Pengiriman</li>
+        <li data-step="3"><span>3</span>Pembayaran</li>
+      </ol>
+    </header>
+    <form class="checkout" id="form-pesan" novalidate>
+      <div class="checkout__form">
+        <section class="card-box" data-step="1" aria-labelledby="h-alamat">
+          <div class="card-head">
+            <h2 id="h-alamat">Alamat Pengiriman</h2>
+            <button class="btn-soft" type="button" id="alamat-baru"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>Alamat Baru</button>
+          </div>
+          <ul class="addr-list" id="alamat-daftar"></ul>
+          <div class="addr-form" id="alamat-form" hidden>
+            <h3 id="alamat-form-judul">Alamat Baru</h3>
+            <div class="field"><label for="nama">Nama penerima</label><input id="nama" name="nama" type="text" autocomplete="name"><p class="field-error" id="err-nama" role="alert" hidden></p></div>
+            <div class="grid-2">
+              <div class="field"><label for="telepon">Nomor HP</label><input id="telepon" name="telepon" type="tel" autocomplete="tel" placeholder="081234567890"><p class="field-error" id="err-telepon" role="alert" hidden></p></div>
+              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><p class="field-error" id="err-email" role="alert" hidden></p></div>
+            </div>
+            <div class="field"><label for="alamat">Alamat lengkap</label><textarea id="alamat" name="alamat" rows="2" autocomplete="street-address"></textarea><p class="field-error" id="err-alamat" role="alert" hidden></p></div>
+            <div class="grid-2">
+              <div class="field"><label for="kota">Kota / Kabupaten</label><input id="kota" name="kota" type="text" autocomplete="address-level2"><p class="field-error" id="err-kota" role="alert" hidden></p></div>
+              <div class="field"><label for="pos">Kode pos</label><input id="pos" name="pos" type="text" inputmode="numeric" maxlength="5" autocomplete="postal-code"><p class="field-error" id="err-pos" role="alert" hidden></p></div>
+            </div>
+            <div class="addr-form__btns">
+              <button class="btn-solid" type="button" id="alamat-simpan">Simpan Alamat</button>
+              <button class="btn-line" type="button" id="alamat-batal">Batal</button>
+            </div>
+          </div>
+          <p class="field-error" id="err-alamat-pilih" role="alert" hidden></p>
+        </section>
+
+        <section class="card-box" data-step="2" aria-labelledby="h-kurir">
+          <h2 id="h-kurir">Metode Pengiriman</h2>
+          <div class="choice-list">
+            <label class="choice choice--kurir"><input type="radio" name="kurir" value="jne" checked><img class="kurir-logo" src="assets/images/jne.svg" alt="JNE"><span><strong>JNE Regular</strong><small>2-3 hari <i aria-hidden="true">|</i> <em id="ongkir-jne">Rp25.000</em></small></span></label>
+            <label class="choice choice--kurir"><input type="radio" name="kurir" value="sicepat"><img class="kurir-logo" src="assets/images/sicepat.svg" alt="SiCepat"><span><strong>SiCepat REG</strong><small>2-3 hari <i aria-hidden="true">|</i> <em id="ongkir-sicepat">Rp28.000</em></small></span></label>
+          </div>
+        </section>
+
+        <section class="card-box" data-step="3" id="bagian-bayar" aria-labelledby="h-bayar" hidden>
+          <h2 id="h-bayar">Metode Pembayaran</h2>
+          <div class="choice-list">
+            <label class="choice"><input type="radio" name="bayar" value="transfer"><span><strong>Transfer bank</strong><small>BCA, BNI, BRI, Mandiri</small></span></label>
+            <label class="choice"><input type="radio" name="bayar" value="ewallet"><span><strong>E-wallet</strong><small>GoPay, OVO, DANA</small></span></label>
+            <label class="choice"><input type="radio" name="bayar" value="cod"><span><strong>Bayar di tempat (COD)</strong><small>Bayar tunai saat barang tiba</small></span></label>
+          </div>
+          <p class="field-error" id="err-bayar" role="alert" hidden></p>
+        </section>
+      </div>
+
+      <aside class="summary" aria-label="Ringkasan pesanan">
+        <h2><span class="d-only">Ringkasan Pesanan</span><span class="m-only">Detail Produk</span></h2>
+        <ul class="mini" id="pesan-items"></ul>
+        <ul class="summary__rows" id="pesan-baris"></ul>
+        <button class="btn-solid btn-solid--block btn-pay" type="submit">Bayar Sekarang <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </aside>
+      <button class="btn-solid btn-solid--block btn-pay-m" type="submit">Buat Pesanan</button>
+    </form>
+    <section class="newsletter newsletter--co" aria-labelledby="judul-news">
+      <div class="newsletter__icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"/></svg></div>
+      <div class="newsletter__text">
+        <h2 id="judul-news">Jadi yang pertama tahu promo &amp; koleksi terbaru dari VIBELY!</h2>
+        <p>Dapatkan diskon 10% untuk pembelian pertamamu.</p>
+      </div>
+      <form class="newsletter__form" id="form-newsletter" novalidate>
+        <div class="newsletter__field">
+          <label class="sr-only" for="email-news">Email</label>
+          <input id="email-news" name="email" type="email" placeholder="Masukan email kamu" autocomplete="email" aria-describedby="news-pesan">
+          <p class="field-error" id="news-pesan" role="alert" hidden></p>
+        </div>
+        <button class="btn-solid" type="submit">Daftar sekarang</button>
+      </form>
+      <img class="newsletter__img" src="assets/images/newsletter.webp" alt="" loading="lazy">
+    </section>
+  </div>
+
+  <div class="empty-state" id="pesan-kosong" hidden>
+    <h2 role="heading" aria-level="1">Belum ada barang untuk dipesan</h2>
+    <p>Tambahkan produk ke keranjang dulu, ya.</p>
+    <a class="btn-solid" href="katalog.html">Mulai belanja</a>
+  </div>
+
+  <section class="success" id="pesan-sukses" hidden aria-live="polite">
+    <div class="success__icon" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></div>
+    <h2 tabindex="-1" role="heading" aria-level="1">Pesanan berhasil dibuat</h2>
+    <p>Terima kasih, <strong id="sukses-nama"></strong>! Pesananmu sudah kami terima.</p>
+    <dl>
+      <div><dt>Nomor pesanan</dt><dd id="sukses-id"></dd></div>
+      <div><dt>Total pembayaran</dt><dd id="sukses-total"></dd></div>
+    </dl>
+    <p id="sukses-petunjuk"></p>
+    <a class="btn-solid" href="index.html">Kembali ke beranda</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <img class="logo__img logo__img--footer" src="assets/images/logo-putih.svg" alt="Vibely">
+      <p class="logo__tag logo__tag--light">Wear your vibe</p>
+    </div>
+    <nav class="footer__col" aria-label="About Vibely"><h2>About Vibely</h2><ul><li><a href="about.html">Tentang Kami</a></li></ul></nav>
+    <nav class="footer__col" aria-label="Customer service"><h2>Customer Service</h2><ul><li><a href="#">Bantuan &amp; FAQ</a></li></ul></nav>
+    <nav class="footer__col" aria-label="Information"><h2>Information</h2><ul><li><a href="#">Cara Belanja</a></li></ul></nav>
+    <nav class="footer__col" aria-label="Legal"><h2>Legal</h2><ul><li><a href="#">Syarat &amp; Ketentuan</a></li><li><a href="#">Kebijakan Privasi</a></li></ul></nav>
+    <div class="footer__col"><h2>Follow Us</h2>
+      <ul class="social">
+        <li><a href="#" aria-label="Instagram"><svg class="icon icon-lg"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="#" aria-label="TikTok"><svg class="icon icon-lg"><use href="#i-tiktok"/></svg></a></li>
+        <li><a href="#" aria-label="YouTube"><svg class="icon icon-lg"><use href="#i-youtube"/></svg></a></li>
+        <li><a href="#" aria-label="Facebook"><svg class="icon icon-lg"><use href="#i-facebook"/></svg></a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">&copy; 2026 VIBELY. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B1230">
+  <title>Dashboard Admin | Vibely</title>
+  <meta name="description" content="Kelola produk dan stok toko Vibely.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="robots" content="noindex">
+</head>
+<body data-page="admin">
+
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.34-4.34"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v1"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.34-4.34M11 8v6M8 11h6"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M8 17V7a1 1 0 0 1 1-1h6.5v11"/><path d="M15.5 9.5h3l2.5 3V17h-1"/><path d="M8 17h.3M11.7 17h4M16 17"/><circle cx="10" cy="17.8" r="1.7"/><circle cx="18" cy="17.8" r="1.7"/><path d="M2 9.5h4.5M3.5 12.5h3M5 15.5H6.5"/></symbol>
+  <symbol id="i-return" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M14.6 12.4a2.6 2.6 0 1 1-1.1-2.1"/><path d="M14.8 8.6v1.8h-1.8"/></symbol>
+  <symbol id="i-secure" viewBox="0 0 24 24"><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/><path d="M5.5 8h13l1.2 12a1 1 0 0 1-1 1.1H5.3a1 1 0 0 1-1-1.1z"/><path d="M9.3 12.3h5.4l-2.7 4z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M2.5 17a24.1 24.1 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.1 24.1 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M10 11v6M14 11v6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.4 3.6a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></symbol>
+</svg>
+
+<a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+<header class="admin-bar">
+  <div class="container admin-bar__inner">
+    <a class="admin-bar__brand" href="admin.html" aria-label="Dashboard admin Vibely">
+      <img class="logo__img" src="assets/images/logo-putih.svg" alt="Vibely">
+      <span class="role-pill role-pill--admin">Admin</span>
+    </a>
+    <nav class="admin-bar__nav" aria-label="Menu admin">
+      <a href="#produk" data-tab="produk" aria-current="page">Produk</a>
+      <a href="#stok" data-tab="stok">Stok</a>
+      <a href="index.html">Lihat toko <span aria-hidden="true">&#8599;</span></a>
+    </nav>
+    <div class="admin-bar__user">
+      <span class="admin-bar__email" id="admin-email" hidden></span>
+      <button type="button" class="admin-bar__out" id="admin-keluar" hidden>Keluar</button>
+    </div>
+  </div>
+</header>
+
+<main id="konten" class="container">
+
+  <!-- Pintu masuk: hanya admin -->
+  <section class="empty-state" id="admin-gerbang" hidden aria-labelledby="judul-gerbang">
+    <span class="role-pill role-pill--admin">Khusus admin</span>
+    <h2 id="judul-gerbang" class="gate-title" role="heading" aria-level="1">Halaman khusus admin</h2>
+    <p id="gerbang-pesan">Masuk dengan akun admin untuk mengelola produk dan stok.</p>
+    <p class="gate-hint">Akun admin demo: <strong>admin@vibely.com</strong> / <strong>admin12345</strong></p>
+    <a class="btn-solid" href="login.html">Ke halaman masuk</a>
+    <a class="link-btn" href="index.html">Kembali ke toko sebagai pengunjung</a>
+  </section>
+
+  <div id="admin-isi" hidden>
+    <header class="page-head">
+      <h1>Dashboard Admin <span class="role-pill role-pill--admin">Mode admin</span></h1>
+      <p>Kelola produk dan stok toko dari satu tempat. Perubahan langsung tampil di Home, Shop, Detail Produk, dan Keranjang.</p>
+    </header>
+
+    <ul class="stats" aria-label="Ringkasan produk dan stok">
+      <li><span class="stats__num" id="stat-total">0</span><span>Total produk</span></li>
+      <li><span class="stats__num" id="stat-unit">0</span><span>Total stok (pcs)</span></li>
+      <li class="stats--warn"><span class="stats__num" id="stat-tipis">0</span><span>Stok menipis</span></li>
+      <li class="stats--bad"><span class="stats__num" id="stat-habis">0</span><span>Stok habis</span></li>
+    </ul>
+
+    <div id="panel-produk">
+    <div class="admin-grid">
+      <section class="card-box" id="sec-tambah" aria-labelledby="judul-form">
+        <h2 id="judul-form">Tambah produk</h2>
+        <form id="form-produk" class="admin-form" novalidate>
+          <div class="field"><label for="p-nama">Nama produk</label><input id="p-nama" type="text" maxlength="60" autocomplete="off"><p class="field-error" id="err-p-nama" role="alert" hidden></p></div>
+
+          <div class="grid-2">
+            <div class="field"><label for="p-harga">Harga (Rp)</label><input id="p-harga" type="number" inputmode="numeric" min="0" step="1000"><p class="field-error" id="err-p-harga" role="alert" hidden></p></div>
+            <div class="field"><label for="p-asli">Harga coret (opsional)</label><input id="p-asli" type="number" inputmode="numeric" min="0" step="1000" placeholder="Isi jika sale"><p class="field-error" id="err-p-asli" role="alert" hidden></p></div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field"><label for="p-tipe">Kategori</label><select id="p-tipe"><option value="">Pilih kategori</option></select><p class="field-error" id="err-p-tipe" role="alert" hidden></p></div>
+            <div class="field"><label for="p-gaya">Gaya</label><select id="p-gaya"><option value="">Pilih gaya</option></select><p class="field-error" id="err-p-gaya" role="alert" hidden></p></div>
+          </div>
+
+          <fieldset class="field" id="fs-stok">
+            <legend>Stok per ukuran</legend>
+            <div id="baris-stok" class="stock-grid"></div>
+            <p class="pw-hint">Stok dihitung per ukuran untuk semua warna. Bisa diubah kapan saja di menu Stok.</p>
+            <p class="field-error" id="err-p-stok" role="alert" hidden></p>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>Pilihan warna (maks. 5)</legend>
+            <div id="baris-warna" class="color-rows"></div>
+            <button class="link-btn" type="button" id="btn-tambah-warna">+ Tambah warna</button>
+            <p class="field-error" id="err-p-warna" role="alert" hidden></p>
+          </fieldset>
+
+          <div class="field"><label for="p-desk">Deskripsi</label><textarea id="p-desk" rows="3" maxlength="300"></textarea><p class="field-error" id="err-p-desk" role="alert" hidden></p></div>
+
+          <div class="field">
+            <label for="p-foto">Foto produk</label>
+            <input id="p-foto" type="file" accept="image/*">
+            <p class="pw-hint">Format gambar apa saja, maks. 5 MB. Foto dikecilkan otomatis.</p>
+            <img id="p-preview" class="preview" alt="Pratinjau foto produk" hidden>
+            <p class="field-error" id="err-p-foto" role="alert" hidden></p>
+          </div>
+
+          <div class="check-list">
+            <label class="check"><input type="checkbox" id="p-baru" checked><span>Beri label NEW</span></label>
+            <label class="check"><input type="checkbox" id="p-home" checked><span>Tampilkan di New Arrivals (Home)</span></label>
+          </div>
+
+          <div class="admin-actions">
+            <button class="btn-solid" type="submit" id="btn-simpan">Tambah produk</button>
+            <button class="btn-line" type="button" id="btn-batal" hidden>Batal</button>
+          </div>
+          <p class="field-error" id="err-umum" role="alert" hidden></p>
+        </form>
+      </section>
+
+      <section class="card-box" id="sec-daftar" aria-labelledby="judul-daftar">
+        <div class="list-head">
+          <h2 id="judul-daftar">Daftar produk</h2>
+          <button class="link-btn" type="button" id="btn-hapus-semua">Hapus semua produk tambahan</button>
+        </div>
+        <div class="table-wrap">
+          <table class="admin-table">
+            <caption class="sr-only">Daftar produk toko</caption>
+            <thead><tr><th scope="col">Foto</th><th scope="col">Nama</th><th scope="col">Kategori</th><th scope="col">Harga</th><th scope="col">Stok</th><th scope="col">Aksi</th></tr></thead>
+            <tbody id="isi-tabel"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+    </div>
+
+    <!-- Panel Stok -->
+    <section class="card-box stock-panel" id="panel-stok" aria-labelledby="judul-stok" hidden>
+      <div class="list-head">
+        <div>
+          <h2 id="judul-stok">Kelola stok</h2>
+          <p class="pw-hint">Stok dihitung per ukuran (semua warna). Stok berkurang otomatis saat pelanggan checkout, dan ukuran yang habis tidak bisa dipesan.</p>
+        </div>
+      </div>
+
+      <div class="stock-toolbar">
+        <div class="stock-search">
+          <label class="sr-only" for="stok-cari">Cari produk</label>
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="stok-cari" type="search" placeholder="Cari nama produk" autocomplete="off">
+        </div>
+        <div class="seg" role="group" aria-label="Filter stok">
+          <button type="button" class="seg__btn is-on" data-filter="semua" aria-pressed="true">Semua</button>
+          <button type="button" class="seg__btn" data-filter="menipis" aria-pressed="false">Menipis</button>
+          <button type="button" class="seg__btn" data-filter="habis" aria-pressed="false">Habis</button>
+        </div>
+      </div>
+      <p class="stock-summary" id="stok-ringkas" role="status" aria-live="polite"></p>
+
+      <div class="table-wrap">
+        <table class="stock-table">
+          <caption class="sr-only">Stok produk per ukuran</caption>
+          <thead><tr><th scope="col">Produk</th><th scope="col">Stok per ukuran</th><th scope="col">Total</th><th scope="col">Status</th><th scope="col">Aksi</th></tr></thead>
+          <tbody id="isi-stok"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="admin-foot"><div class="container">Area admin Vibely &middot; hanya untuk pengelola toko. <a href="index.html">Kembali ke toko</a></div></footer>
+
+<nav class="tabbar tabbar--admin" id="admin-tabbar" aria-label="Navigasi admin" hidden>
+  <a href="#produk" data-tab="produk" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg><span>Produk</span></a>
+  <a href="#stok" data-tab="stok"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg><span>Stok</span></a>
+  <a href="index.html"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg><span>Toko</span></a>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
